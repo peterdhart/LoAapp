@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "platform": "4.2.0",
+  "platform": "4.4.2",
   "metadata": {
     "appmode": "shiny",
-    "primary_rmd": {},
-    "primary_html": {},
-    "content_category": {},
+    "primary_rmd": null,
+    "primary_html": null,
+    "content_category": null,
     "has_parameters": false
   },
   "packages": {
