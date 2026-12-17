@@ -6,7 +6,8 @@ An open-science **R Shiny + Plotly** dashboard for evaluating continuous method 
 
 * **Live Web Application (No R Required):** [Launch Interactive Dashboard](https://peterhart-loaapp.share.connect.posit.cloud)
 * **Archived Software DOI:** [https://doi.org/10.5281/zenodo.25342567](https://doi.org/10.5281/zenodo.25342567)
-* **Source Code Repository:** [https://github.com](https://github.com)
+* **Source Code Repository:** https://github.com/peterdhart/LoAapp
+* **Companion Continuous Tool (`CatAgreeApp`):** https://peterhart-catagreeapp.share.connect.posit.cloud
 
 ---
 
