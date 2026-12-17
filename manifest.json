@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "platform": "4.4.2",
   "metadata": {
     "appmode": "shiny",
     "primary_rmd": null,
@@ -10,11 +11,19 @@
   "packages": {
     "shiny": {
       "Source": "CRAN",
-      "Repository": "https://r-project.org"
+      "Repository": "https://r-project.org",
+      "description": {
+        "Package": "shiny",
+        "Version": "1.10.0"
+      }
     },
     "plotly": {
       "Source": "CRAN",
-      "Repository": "https://r-project.org"
+      "Repository": "https://r-project.org",
+      "description": {
+        "Package": "plotly",
+        "Version": "4.10.4"
+      }
     }
   },
   "files": {
