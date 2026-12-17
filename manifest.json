@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "metadata": {
+    "appmode": "shiny",
+    "primary_rmd": null,
+    "primary_html": null,
+    "content_category": null,
+    "has_parameters": false
+  },
+  "packages": {
+    "shiny": {
+      "Source": "CRAN",
+      "Repository": "https://r-project.org"
+    },
+    "plotly": {
+      "Source": "CRAN",
+      "Repository": "https://r-project.org"
+    }
+  },
+  "files": {
+    "app.R": {}
+  }
+}
