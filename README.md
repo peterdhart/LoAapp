@@ -1,9 +1,12 @@
 # Interactive Subgroup Reliability & Bland-Altman LoA Analyzer (`LoAapp`)
 
+[![DOI](https://zenodo.org/badge/github/1501000696.svg)](https://doi.org/10.5281/zenodo.25342567)
+
 An open-science **R Shiny + Plotly** dashboard for evaluating continuous method agreement, Limits of Agreement (LoA), proportional bias, and subgroup reliability diagnostics.
 
 * **Live Web Application (No R Required):** [Launch Interactive Dashboard](https://peterhart-loaapp.share.connect.posit.cloud)
-* **Source Code Repository:** `https://github.com`
+* **Archived Software DOI:** [https://doi.org/10.5281/zenodo.25342567](https://doi.org/10.5281/zenodo.25342567)
+* **Source Code Repository:** [https://github.com](https://github.com)
 
 ---
 
@@ -43,7 +46,7 @@ shiny::runGitHub("LoAapp", "peterdhart")
 
 ## Citation
 
-If you use this software in your research, please cite both the companion methodological paper and this software repository:
+If you use this software in your research, please cite both the companion methodological paper and the Zenodo software archive:
 
 * **Methodological Paper:** Hart, P. D. (2026). *Interactive subgroup reliability and Bland-Altman Limits of Agreement analysis*. Research in Psychology and Behavioral Sciences.
-* **Software:** Hart, P. D. (2026). *LoAapp: Interactive Subgroup Reliability & Bland-Altman LoA Analyzer* (Version 1.0) [Computer software]. GitHub. `https://github.com`
+* **Software:** Hart, P. D. (2026). *LoAapp: Interactive Subgroup Reliability & Bland-Altman LoA Analyzer* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25342567
