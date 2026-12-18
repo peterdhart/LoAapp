@@ -467,10 +467,11 @@ server <- function(input, output, session) {
   })
   
   stats_res <- reactive({
-    df <- filtered_data()
-    req(input$m1_col, input$m2_col)
-    compute_ba_stats(df[[input$m1_col]], df[[input$m2_col]])
-  })
+  df <- filtered_data()
+  req(input$m1_col, input$m2_col)
+  req(all(c(input$m1_col, input$m2_col) %in% names(df)))
+  compute_ba_stats(df[[input$m1_col]], df[[input$m2_col]])
+})
   
   output$assumption_banner <- renderUI({
     st <- stats_res()
@@ -568,10 +569,11 @@ server <- function(input, output, session) {
   
   # Optional Scale Internal Consistency & Unidimensionality Card
   output$scale_card_ui <- renderUI({
-    req(length(input$scale_items) >= 2)
-    df <- filtered_data()
-    sc <- compute_scale_psychometrics(df[, input$scale_items, drop = FALSE])
-    req(sc)
+  req(length(input$scale_items) >= 2)
+  df <- filtered_data()
+  req(all(input$scale_items %in% names(df)))
+  sc <- compute_scale_psychometrics(df[, input$scale_items, drop = FALSE])
+  req(sc)
     
     div(class = "kpi-box",
         div(class = "kpi-title", sprintf("Scale Internal Consistency & Factor Unidimensionality (%d Selected Items)", sc$k)),
