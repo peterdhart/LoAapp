@@ -729,9 +729,10 @@ server <- function(input, output, session) {
                 choices = mods$cat)
   })
   
-  batch_table_df <- reactive({
+    batch_table_df <- reactive({
     df <- raw_data()
     req(input$m1_col, input$m2_col, input$batch_cat_col)
+    req(all(c(input$m1_col, input$m2_col, input$batch_cat_col) %in% names(df)))
     
     format_row <- function(label, sub_df) {
       st <- compute_ba_stats(sub_df[[input$m1_col]], sub_df[[input$m2_col]])
