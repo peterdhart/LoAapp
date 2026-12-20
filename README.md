@@ -7,7 +7,7 @@ An open-science **R Shiny + Plotly** dashboard for evaluating continuous method 
 * **Live Web Application (No R Required):** [Launch Interactive Dashboard](https://peterhart-loaapp.share.connect.posit.cloud)
 * **Archived Software DOI:** [https://doi.org/10.5281/zenodo.25342567](https://doi.org/10.5281/zenodo.25342567)
 * **Source Code Repository:** https://github.com/peterdhart/LoAapp
-* **Companion Continuous Tool (`CatAgreeApp`):** https://peterhart-catagreeapp.share.connect.posit.cloud
+* **Companion Categorical Tool (`CatAgreeApp`):** https://peterhart-catagreeapp.share.connect.posit.cloud
 
 ---
 
@@ -51,3 +51,4 @@ If you use this software in your research, please cite both the companion method
 
 * **Methodological Paper:** Hart, P. D. (2026). *Interactive subgroup reliability and Bland-Altman Limits of Agreement analysis*. Research in Psychology and Behavioral Sciences.
 * **Software:** Hart, P. D. (2026). *LoAapp: Interactive Subgroup Reliability & Bland-Altman LoA Analyzer* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25342567
+* **Companion Categorical Software (`CatAgreeApp`):** Hart, P. D. (2026). *CatAgreeApp: Interactive Categorical Agreement & 2-Way Mosaic Analyzer* (Version 1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25348445
