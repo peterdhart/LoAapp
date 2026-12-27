@@ -397,10 +397,11 @@ server <- function(input, output, session) {
                 choices = num_cols, selected = default_items, multiple = TRUE)
   })
   
-  moderator_cols <- reactive({
+    moderator_cols <- reactive({
     df <- raw_data()
     req(input$m1_col, input$m2_col)
-    exclude <- unique(c(input$m1_col, input$m2_col, input$id_col, input$scale_items))
+    id_like <- grep("id$", names(df), ignore.case = TRUE, value = TRUE)
+    exclude <- unique(c(input$m1_col, input$m2_col, input$scale_items, id_like))
     rem <- setdiff(names(df), exclude)
     
     cat_cols <- rem[sapply(df[rem], function(x) is.character(x) || is.factor(x) || length(unique(x)) <= 8)]
@@ -409,7 +410,7 @@ server <- function(input, output, session) {
   })
   
   output$color_var_ui <- renderUI({
-    mods <- moderator_cols()
+    mods <- 
     selectInput("color_col", "Color Points By Subgroup:", choices = c("None" = "None", mods$cat))
   })
   
