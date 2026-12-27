@@ -409,8 +409,8 @@ server <- function(input, output, session) {
     list(cat = cat_cols, num = num_cols)
   })
   
-  output$color_var_ui <- renderUI({
-    mods <- 
+    output$color_var_ui <- renderUI({
+    mods <- moderator_cols()
     selectInput("color_col", "Color Points By Subgroup:", choices = c("None" = "None", mods$cat))
   })
   
